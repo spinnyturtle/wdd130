@@ -1,4 +1,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&display=swap');
+
 header {
     background-color: #2E2532;
     width: 100%;
@@ -6,25 +9,45 @@ header {
     justify-content: space-around;
     display: flex;
     align-items: center;
-      font-family: "Playfair Display", sans-serif;  
+}
+p {
+    font-size: 30px;
+    font-family: "EB Garamond";
+    color: #201A23;
 }
 
 header a{
     text-decoration: none;
     font-size: 35px;
     color: #D7B377;
-  font-family: "Playfair Display", sans-serif;
+    font-family: 'Playfair Display';
+  display: inline-block;
+  text-decoration: none;
+
+  transition: transform 0.3s ease-in-out;
+}
+
+a:hover {
+ 
+  transform: scale(1.1);
 }
 
 .hero {
- height: 600px;
- width: auto;
+ height: 75vh;
+ width: 75%;
   background-size: cover;
   background-position: center;
- align-content: center;
+ align-items: center;
+ justify-self: center;
+   font-family: 'Playfair Display';
 display: flex;
  background:  url("Images/Hero-Image.png") center/cover no-repeat;
  justify-content: center;
+   text-shadow: 2px 2px black;  
+ color: #D7B377;
+ font-size: x-large;
+ border-radius: 40px;
+ margin: 10px 0px 10px 0px;
 }
 
 body {
@@ -32,3 +55,135 @@ body {
     margin: 0px;
     padding: 0px;
 }   
+
+.htp h1 {
+    justify-self: center;
+    align-self: center;
+    color: #2E2532;
+    font-size: 100px;
+    font-family: "Playfair display", serif;
+}
+
+.roles h1 {
+     justify-self: center;
+    align-content: center;
+    color: #2E2532;
+    font-size: 60px;
+    font-family: "Playfair display", serif;
+}
+
+.htp h2 {
+     justify-self: center;
+    align-self: center;
+    color: #2E2532;
+    font-size: 50px;
+    font-family: "Libre Caslon Text";
+}
+.tb {
+    align-content: center;
+    justify-content: center;
+  display: flex;
+}
+.tb p {
+    text-align: left;
+    margin: 30px;
+}
+.tb img {
+     border-radius: 40px;
+      margin: 0px 0px 50px 50px;
+}
+
+.hook {
+    align-content: center;
+    justify-content: center;
+  display: flex;
+}
+.hook p {
+    text-align: left;
+    margin: 30px;
+
+}
+.hook img {
+     border-radius: 40px;
+     margin: 0px 50px 50px 0px;
+}
+footer {
+     background-color: #2E2532;
+    width: 100%;
+    height: 150px;
+align-items: center;
+    display: flex;
+    justify-content: center;
+
+}
+
+.SandE, .bp{
+ text-align: center;
+}
+footer p{
+    text-decoration: none;
+    font-size: 20px;
+    color: #D7B377;
+    font-family: 'Playfair Display';
+  display: inline-block;
+  text-decoration: none;
+
+margin-left: 50px;
+}
+
+.Townsfolk{
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+     width: 50%;
+    justify-self: center;
+}
+
+.minions{
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+     width: 50%;
+    justify-self: center;
+}
+#outsiders{
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+     width: 50%;
+    justify-self: center;
+}
+
+.demon{
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+     width: 50%;
+    justify-self: center;
+}
+.townsfolk_roles img{
+ width: auto;
+ height: 256px;
+}
+
+.minion_roles img{
+    width: auto;
+ height: 256px;
+}
+.outsider_roles img{
+        width: auto;
+ height: 256px;
+}
+.imp img{
+    width: auto;
+ height: 256px; 
+}
+.washer, .investigator, .chef, .empath, .fortune_teller, .undertaker, .monk, .ravenkeeper, .virgin, .slayer, .soldier, .mayor, .saint, .recluse, .drunk, .butler,.poisoner, .spy, .scarletwoman, .baron, .imp  {
+    display: flex;
+    align-items: center;
+}
+
+
+.bold {
+font-weight: bold;
+}

@@ -1,6 +1,6 @@
 
 #content{
-max-width: 1600px;
+max-width: 100%;
 margin: 0px auto;
 text-align: center;
 }
@@ -145,7 +145,7 @@ footer p{
 }
 
 #hero-img{
-    width: 1700px;
+    width: 100%;
 }
 
 .web {
