@@ -17,14 +17,17 @@ header {
     justify-content: center;
     display: flex;
     align-items: center;
-   gap: 10%;
+   gap: 10%; 
 }
 header a{
     text-decoration: none;
     font-family: 'lato';
     font-size: 25px;
     color: rgb(36, 36, 36);
-
+  transition: transform 0.3s ease-in-out;
+}
+a:hover{
+  transform: scale(1.1);
 }
 body{
     background-color: #FFE2D1;
